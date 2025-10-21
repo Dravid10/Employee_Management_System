@@ -1,0 +1,4 @@
+- [x] Change package from "org.ProjectGurukul" to "Project" in EmployeeManagement.java
+- [x] Rename JFrame variable from "frmStduentManagementSystem" to "frmEmployeeManagementSystem" and update all references
+- [x] Fix parameter order in updateEmployeeData call (swap contact and joinDate)
+- [x] Remove trailing space in title text
